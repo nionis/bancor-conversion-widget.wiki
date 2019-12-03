@@ -1,3 +1,3 @@
 Welcome to the bancor-conversion-widget wiki!
 
-* [Integration guide](../Integration-guide)
+* [Integration guide](https://github.com/nionis/bancor-conversion-widget/wiki/Integration-guide)
