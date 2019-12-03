@@ -1,6 +1,6 @@
 # Introduction
 
-Hey, my name is Steve and I am the creator of this project, in this guide I will be demonstrating how to integrate the widget in your own website. My goal was to build a widget that is easy to use (from a user's prospective) **and** integrate as a developer.
+Hey, my name is Steve and I am the creator of this project, in this guide I will be demonstrating how to integrate the widget in your own website. My goal was to build a widget that is easy to use (from a user's perspective) **and** integrate as a developer.
 Steps:
 1. Installation
 2. Properties
