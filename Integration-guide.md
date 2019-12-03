@@ -77,4 +77,4 @@ You can find the full list of properties [here](https://github.com/nionis/bancor
 - [svelte](https://codesandbox.io/s/musing-dirac-8zmr9?fontsize=14&hidenavigation=1&theme=dark)
 
 
-That's it! I hope you have found this guide helpful and feel free to open an issue if you have encountered any bugs.
+That's it! I hope you found this guide helpful and feel free to open an issue if you encountered any bugs.
