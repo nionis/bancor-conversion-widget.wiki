@@ -70,4 +70,11 @@ Here is a breakdown of the above snippet:
 Now that we added an affiliate fee, every `BNT` conversion will reward you with `1%` of the total `BNT` converted.
 You can find the full list of properties [here](https://github.com/nionis/bancor-conversion-widget#available-properties).
 
+### Live examples:
+
+- [vanilla](https://codesandbox.io/s/bancor-conversion-widget-in-vanilla-2q28g?fontsize=14&hidenavigation=1&theme=dark)
+- [react](https://codesandbox.io/s/awesome-grass-e12df?fontsize=14&hidenavigation=1&theme=dark)
+- [svelte](https://codesandbox.io/s/musing-dirac-8zmr9?fontsize=14&hidenavigation=1&theme=dark)
+
+
 That's it! I hope you have found this guide helpful and feel free to open an issue if you have encountered any bugs.
